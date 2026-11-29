@@ -3,6 +3,16 @@
 A personal web app for mean-variance portfolio optimization and walk-forward backtesting.
 It runs locally and listens on `127.0.0.1` only.
 
+## Screenshots
+
+![Optimize view: 3,000 sampled portfolios, the efficient frontier, and the max Sharpe and min volatility picks for SPY, TLT, GLD and QQQ](docs/screenshots/optimize.png)
+
+*Optimize: sampled portfolios, the efficient frontier, and the max Sharpe and minimum volatility portfolios.*
+
+![Backtest view: growth of $1 and drawdowns for each strategy against SPY, with a performance table](docs/screenshots/backtest.png)
+
+*Backtest: a 10-year walk-forward test with monthly rebalancing, compared with SPY.*
+
 ## Run it
 
 Mac/Linux:
